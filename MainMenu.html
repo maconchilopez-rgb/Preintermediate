@@ -1,0 +1,1264 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<style>
+		@font-face {
+		font-family: 'Stag Sans Web';
+		src:url('css/fonts/StagSansBookWeb.woff') format('woff'),
+		url('css/fonts/StagSansBookWeb.ttf') format('truetype');
+
+		font-weight:  400;
+		font-style:   normal;
+		font-stretch: normal;}
+
+		@font-face {
+		font-family: 'Stag Sans Web';
+		src: url('css/fonts/StagSansSemiboldWeb.eot');
+		src: url('css/fonts/StagSansSemiboldWeb.eot?#iefix') format('embedded-opentype'),
+		 url('css/fonts/StagSansSemiboldWeb.woff') format('woff'),
+		 url('css/fonts/StagSansSemiboldWeb.ttf') format('truetype');
+		font-weight:  600;
+		font-style:   normal;
+		font-stretch: normal;}
+
+		@font-face {
+		font-family: 'Stag Sans Web';
+		src: url('css/fonts/StagSansLightWeb.eot');
+		src: url('css/fonts/StagSansLightWeb.eot?#iefix') format('embedded-opentype'),
+		url('css/fonts/StagSansLightWeb.woff') format('woff'),
+		url('css/fonts/StagSansLightWeb.ttf') format('truetype');
+		font-weight:  300;
+		font-style:   normal;
+		font-stretch: normal;}
+
+		@font-face {
+		font-family: 'Stag Sans Medium';
+		src: url('css/fonts/StagSansMedium.otf') format('opentype');
+		font-weight:  400;
+		font-style:   normal;
+		font-stretch: normal;}
+
+		@font-face {
+
+
+		 font-family: 'SoupofJustice';
+		src: url('css/fonts/soupofjustice.woff2') format('woff2'),
+         url('css/fonts/soupofjustice.woff') format('woff');
+		font-weight: normal;
+		font-style: normal;
+
+
+		}
+
+		@font-face {
+		font-family: 'mmAsap';
+		src:url('css/fonts/mmAsap-Bold.otf') format('opentype');
+		font-weight:  700;
+		font-style:   normal;
+		font-stretch: normal;}
+
+
+
+		@font-face {
+		font-family: 'Sassoon';
+		src:url('css/fonts/mmSassoonPrimary-Medium.otf') format('opentype');
+		font-weight:  400;
+		font-style:   normal;
+		font-stretch: normal;}
+
+		@font-face {
+		font-family: 'CFAsty';
+		src:url('css/fonts/CFAstyStd-Book_0.otf') format('opentype');
+		font-weight:  400;
+		font-style:   normal;
+		font-stretch: normal;}
+
+		@font-face {
+		font-family: 'CFAsty';
+		src:url('css/fonts/CFAstyStd-Medium_0.otf') format('opentype');
+		font-weight:  300;
+		font-style:   normal;
+		font-stretch: normal;}
+		
+		@font-face {
+		font-family: 'CFAsty Medium Oblique';
+		src:url('css/fonts/CFAstyStd-MediumOblique.otf') format('opentype');
+		font-weight:  300;
+		font-style:   normal;
+		font-stretch: normal;}
+
+		@font-face {
+		font-family: 'CFAsty Std Bold';
+		src:url('css/fonts/CFAstyStd-Bold.otf') format('opentype');
+		font-weight:  normal;
+		font-style:   normal;
+		font-stretch: normal;
+		}
+
+
+
+	</style>
+
+	<script src="js/jquery.js"></script>
+	
+	<script src="js/r.js"></script>
+	<script src="js/MainMenu.js"></script>
+	<script src="js/Thumbs/SbJson.js"></script>
+	<script src="js/Thumbs/WbJson.js"></script>
+	<link rel="icon" type="image/png" href="icon.ico"/>
+	<link rel="stylesheet" type="text/css" href="css/MainMenu.css">
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+	<meta charset="utf-8">
+</head>
+<body>
+<div class="IWB secondary loading">
+
+	<div class="loadingGif">
+		<div class="loader" id="loader-1">
+			<div class="loadingText">Loading</div>
+		</div>
+
+
+	</div>
+	<div class="intro">
+		<img src="Images/Main/intro.jpg"/>
+		<audio><source src="Audio/Intro.mp3" type="audio/mpeg"></audio>
+
+	</div>
+
+
+	<div class="main" id="main">
+
+
+		<div class="levelWrapper">
+			<div class="slideshow">
+				<img src="Images/Main/main.jpg"/>
+			</div>
+			<div class="logoImg">
+				<img src="Images/Main/logoMain.png"/>
+
+			</div>
+
+		</div>
+
+		<div class="mainButtons firstLevel">
+
+			<div class="mainCol" style="margin-left:20px;">
+			<div class="mainBtn mainNormal " data-secondtarget="SB">
+				<div class="mainTitle">
+				<svg x="0px" y="0px" width="38px" height="34px" >
+					<path d="M35.46,12.988l0.055,2.423c-0.051,0.04-0.098,0.085-0.139,0.137c0,0-12.404,14.988-13.246,16.006
+					c-1.23-0.396-17.667-5.65-18.252-5.836c-1.164-1.415-1.58-2.748-1.58-3.904c0-1.368,0.553-2.486,1.033-3.201l17.915,5.824
+					c0.406,0.134,0.854,0.004,1.125-0.326L36.622,6.939c0.227-0.274,0.299-0.646,0.191-0.984c-0.107-0.338-0.381-0.6-0.725-0.692
+					L17.392,0.227c-0.384-0.102-0.792,0.021-1.055,0.319L2.087,16.673c-0.093,0.104-0.155,0.227-0.199,0.355
+					c-1.603,2.109-3.003,6.174,0.567,10.269c0.125,0.144,0.287,0.252,0.47,0.309l19.242,6.153c0.406,0.129,0.852-0.003,1.123-0.33
+					l12.65-15.285l0,0c0,0,1.918-1.719,1.838-3.119S35.46,12.988,35.46,12.988 M15.04,8.552l3.797-4.32l10.34,2.88l-3.664,4.451
+					L15.04,8.552z"/>
+				</svg>
+				<span>Student's Book</span>
+				</div>
+			</div>
+
+
+
+			<div class="mainBtn mainNormal " data-secondtarget="WB">
+				<div class="mainTitle">
+				<svg width="24px" height="30px">
+					<path d="M12.825,3.818c0,0,2.178-0.067,5.295,2.456c3.118,2.523,3.648,4.783,3.648,4.783L10.909,25.122
+						c0,0-0.206,0.041-0.313,0.081L0,29.838L1.958,18.21c0.017-0.113,0.005-0.326,0.005-0.326L12.825,3.818z M22.806,9.406
+						c0,0-1.174-2.812-3.415-4.626c-2.243-1.817-5.338-2.465-5.338-2.465c1.905-2.464,5.406-2.874,7.82-0.914
+						C24.293,3.357,24.71,6.944,22.806,9.406 M10.177,24.211c0.039-0.02,0.081-0.021,0.12-0.028
+						c-0.627-0.889-1.744-2.284-3.316-3.556c-1.542-1.248-3.027-1.982-3.979-2.373c0.007,0.05,0.007,0.096-0.003,0.146
+						c0,0-0.591,3.524-1.07,6.375l2.438,1.977C6.965,25.612,10.177,24.211,10.177,24.211"/>
+				</svg>
+				<span>Workbook</span>
+				</div>
+			</div>
+
+
+
+			
+			</div>
+			<div class="mainCol" style="margin-left:-40px;">
+			<div class="mainBtn mainInv " data-type='VC'>
+				<div class="mainTitle">
+				<svg width="30px" height="32px">
+					<g>
+						<polygon points="21.854,29.834 24.713,31.732 24.713,20.854 19.083,20.854 19.083,31.732 	"/>
+						<path d="M12.269,6.735h-0.053c0,0-0.195,0.71-0.305,0.966l-1.146,2.687h2.194L12.38,7.701
+							C12.344,7.505,12.269,6.735,12.269,6.735z"/>
+						<path d="M20.363,8.304c-0.87,0-1.254,0.742-1.182,2.251c0.068,1.464,0.506,2.25,1.348,2.25
+							c0.584,0,0.975-0.425,1.205-0.89l-0.26-2.688C21.255,8.712,20.797,8.304,20.363,8.304z"/>
+						<path d="M29.729,18.451c0.253-0.334,0.334-0.764,0.223-1.168L26.24,2.439c-0.36-1.284-1.532-2.171-2.865-2.171
+							H7.999c-1.313,0-2.458,0.867-2.847,2.159c-0.256,0.847-4.597,17.1-4.822,17.885C0.135,20.986,0,21.523,0,22.389
+							c0,2.918,1.858,5.291,4.142,5.291h23.663c1.039,0,1.883-0.844,1.883-1.883H4.142c-1.224,0-2.259-1.561-2.259-3.408
+							c0-1.85,1.035-3.41,2.259-3.41h24.524C29.083,18.979,29.477,18.783,29.729,18.451z M15.533,14.542h-0.697
+							c-0.459,0-0.805-0.077-0.871-0.318l-0.51-1.843h-3.59l-0.88,1.843c-0.113,0.227-0.397,0.318-0.777,0.318H7.573
+							c-0.666,0-0.943-0.12-0.902-0.335c0.014-0.074,0.063-0.164,0.114-0.27l4.658-9.708c0.107-0.241,0.396-0.317,0.763-0.317h0.662
+							c0.369,0,0.642,0.076,0.7,0.317l2.718,9.708c0.027,0.105,0.043,0.195,0.043,0.27C16.328,14.421,16.09,14.542,15.533,14.542z
+							 M22.715,14.525c-0.508,0-0.604-0.634-0.734-1.025c-0.299,0.647-1.033,1.133-2.019,1.133c-1.716,0-2.974-1.451-2.981-4.077
+							c-0.009-2.462,0.93-4.062,2.655-4.062c0.82,0,1.538,0.619,1.827,1.043l0.008-0.334c0.008-0.316-0.035-0.62,0.531-0.62h0.379
+							c0.565,0,0.833,0.168,0.877,0.484l0.669,4.786c0.217,1.555,0.448,1.872,0.493,2.189C24.473,14.405,23.11,14.525,22.715,14.525z"/>
+					</g>
+				</svg>
+				<span>Vocabulary List</span>
+				</div>
+			</div>
+
+			
+
+
+
+			<div class="mainBtn mainInv " data-secondtarget="VW" style="width:550px">
+				<div class="mainTitle">
+				<svg width="55px" height="55px" viewBox="0 0 45 45" enable-background="new 0 0 45 45" style="float: left; margin: 18px -20px 0px 10px;">
+					<path fill="#00A5FF" d="M37.28,22.202l-3.468,2.718v-1.603c0-1.099-0.895-1.987-1.994-1.987h-9.326
+					c-1.101,0-1.992,0.889-1.992,1.987v6.446c0,1.097,0.892,1.989,1.992,1.989h9.326c1.1,0,1.994-0.893,1.994-1.989V28.16
+					l3.468,2.718c0.541,0.424,1.22-0.106,1.22-0.953v-6.768C38.5,22.31,37.821,21.779,37.28,22.202z"/>
+					<path fill="#00A5FF" d="M30.126,20.406c1.564,0,2.83-1.266,2.83-2.828c0-1.562-1.266-2.825-2.83-2.825
+					c-1.566,0-2.832,1.264-2.832,2.825C27.294,19.141,28.56,20.406,30.126,20.406z"/>
+
+					<path fill="#00A5FF" d="M25.024,15.037l-3.356,4.376c0.52,0.604,1.28,0.993,2.139,0.993c1.564,0,2.832-1.266,2.832-2.828
+					C26.639,16.454,25.977,15.492,25.024,15.037z"/>
+
+					<path fill="#00A5FF" d="M14.842,12.188c0,0,1.452-0.044,3.53,1.634c2.079,1.68,2.433,3.184,2.433,3.184l-7.239,9.357
+					c0,0-0.137,0.027-0.209,0.054l-7.064,3.084l1.305-7.736c0.012-0.076,0.004-0.217,0.004-0.217L14.842,12.188z M21.496,15.907
+					c0,0-0.783-1.871-2.277-3.078c-1.495-1.209-3.558-1.64-3.558-1.64c1.27-1.64,3.603-1.912,5.213-0.608
+					C22.487,11.883,22.765,14.27,21.496,15.907 M13.076,25.757c0.026-0.013,0.056-0.014,0.08-0.018
+					c-0.418-0.592-1.163-1.521-2.211-2.367c-1.028-0.83-2.018-1.318-2.651-1.579c0.004,0.033,0.004,0.064-0.004,0.098
+					c0,0-0.394,2.345-0.714,4.24l1.626,1.316C10.936,26.689,13.076,25.757,13.076,25.757"/>
+				</svg>
+				<span>Videos & Worksheets</span>
+				</div>
+			</div>
+
+
+
+
+
+		</div>
+				</div>
+
+		<div class="secondLevel mainSecondLevel">
+			<div data-second="SB">
+				<div class="secondLevelHeader">
+					<svg x="0px" y="0px" width="38px" height="34px" viewbox="0 0 38 34">
+					<path d="M35.46,12.988l0.055,2.423c-0.051,0.04-0.098,0.085-0.139,0.137c0,0-12.404,14.988-13.246,16.006
+					c-1.23-0.396-17.667-5.65-18.252-5.836c-1.164-1.415-1.58-2.748-1.58-3.904c0-1.368,0.553-2.486,1.033-3.201l17.915,5.824
+					c0.406,0.134,0.854,0.004,1.125-0.326L36.622,6.939c0.227-0.274,0.299-0.646,0.191-0.984c-0.107-0.338-0.381-0.6-0.725-0.692
+					L17.392,0.227c-0.384-0.102-0.792,0.021-1.055,0.319L2.087,16.673c-0.093,0.104-0.155,0.227-0.199,0.355
+					c-1.603,2.109-3.003,6.174,0.567,10.269c0.125,0.144,0.287,0.252,0.47,0.309l19.242,6.153c0.406,0.129,0.852-0.003,1.123-0.33
+					l12.65-15.285l0,0c0,0,1.918-1.719,1.838-3.119S35.46,12.988,35.46,12.988 M15.04,8.552l3.797-4.32l10.34,2.88l-3.664,4.451
+					L15.04,8.552z"/>
+				</svg><span>Student's Book</span>
+				</div>
+
+				<div class="secondMore">
+
+				</div>
+				<div class="secondButtonWrapper" >
+					
+
+					
+					<div class="secondButton " data-secondmodule="1">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+								<div class="secondSub">1</div>
+							</div>
+
+					</div>
+
+					<div class="secondButton " data-secondmodule="2">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">2</div>
+						</div>
+	
+					</div>
+
+					<div class="secondButton " data-secondmodule="3">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">3</div>
+						</div>
+
+					</div>
+					
+					<div class="secondButton " data-secondmodule="16">
+						<div class="secondModuleButton">
+							<div class="secondTitle" style="font-size:20px;padding-top:28px;">Revision</div>
+							<div class="secondSub" style="font-family:CFAsty Medium Oblique;font-size:14px;padding-top:11px;line-height:15px;">Units<br/>1-3</div>
+						</div>
+	
+					</div>
+					
+					<div class="secondButton " data-secondmodule="4">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">4</div>
+						</div>
+					</div>
+				
+
+					<div class="secondButton " data-secondmodule="5">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">5</div>
+						</div>
+					</div>
+					
+					<div class="secondButton " data-secondmodule="6">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">6</div>
+						</div>
+
+					</div>
+					
+					
+					<div class="secondButton " data-secondmodule="17">
+						<div class="secondModuleButton">
+							<div class="secondTitle" style="font-size:20px;padding-top:28px;">Revision</div>
+							<div class="secondSub" style="font-family:CFAsty Medium Oblique;font-size:14px;padding-top:11px;line-height:15px;">Units<br/>4-6</div>
+						</div>
+
+					</div>
+
+					<div style="clear:both;"></div>
+					
+					
+					<div class="secondButton " data-secondmodule="7">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">7</div>
+						</div>
+	
+					</div>
+
+					<div class="secondButton " data-secondmodule="8">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">8</div>
+						</div>
+
+					</div>
+					
+
+
+					<div class="secondButton " data-secondmodule="9">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+								<div class="secondSub">9</div>
+							</div>
+					</div>
+					
+										
+					<div class="secondButton " data-secondmodule="18">
+						<div class="secondModuleButton">
+							<div class="secondTitle" style="font-size:20px;padding-top:28px;">Revision</div>
+							<div class="secondSub" style="font-family:CFAsty Medium Oblique;font-size:14px;padding-top:11px;line-height:15px;">Units<br/>7-9</div>
+						</div>
+
+					</div>
+
+					<div class="secondButton " data-secondmodule="10">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">10</div>
+						</div>
+	
+
+					</div>
+
+					<div class="secondButton " data-secondmodule="11">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">11</div>
+						</div>
+					</div>
+					<div class="secondButton " data-secondmodule="12">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">12</div>
+						</div>
+					</div>
+					
+					<div class="secondButton " data-secondmodule="19">
+						<div class="secondModuleButton">
+							<div class="secondTitle" style="font-size:20px;padding-top:28px;">Revision</div>
+							<div class="secondSub" style="font-family:CFAsty Medium Oblique;font-size:14px;padding-top:11px;line-height:15px;">Units<br/>10-12</div>
+						</div>
+	
+					</div>
+
+
+					<div style="clear:both;"></div>
+
+					<div class="secondButton " data-secondmodule="13" style="margin-left:195px;">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">13</div>
+						</div>
+					</div>
+					
+					<div class="secondButton " data-secondmodule="14">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">14</div>
+						</div>
+					</div>
+
+					<div class="secondButton " data-secondmodule="15">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">15</div>
+						</div>
+
+					</div>
+
+					
+
+					
+					<div class="secondButton " data-secondmodule="20">
+						<div class="secondModuleButton">
+							<div class="secondTitle" style="font-size:20px;padding-top:28px;">Revision</div>
+							<div class="secondSub" style="font-family:CFAsty Medium Oblique;font-size:14px;padding-top:11px;line-height:15px;">Units<br/>13-15</div>
+						</div>
+
+					</div>
+					
+
+
+					<div class="secondButton" data-goto="EX/Irregular;1"> 
+						<div class="secondExtraButton">
+							<div class="secondTitle" style="padding-top: 29px;">Irregular Verbs</div>
+							<div class="secondSub" style="top:50px"></div>
+						</div>
+					</div>
+
+
+
+
+
+
+
+				</div>
+			</div>
+
+			<div data-second="WB">
+				<div class="secondLevelHeader">
+					<svg width="24px" height="30px" viewBox="0 0 24 30">
+					<path d="M12.825,3.818c0,0,2.178-0.067,5.295,2.456c3.118,2.523,3.648,4.783,3.648,4.783L10.909,25.122
+						c0,0-0.206,0.041-0.313,0.081L0,29.838L1.958,18.21c0.017-0.113,0.005-0.326,0.005-0.326L12.825,3.818z M22.806,9.406
+						c0,0-1.174-2.812-3.415-4.626c-2.243-1.817-5.338-2.465-5.338-2.465c1.905-2.464,5.406-2.874,7.82-0.914
+						C24.293,3.357,24.71,6.944,22.806,9.406 M10.177,24.211c0.039-0.02,0.081-0.021,0.12-0.028
+						c-0.627-0.889-1.744-2.284-3.316-3.556c-1.542-1.248-3.027-1.982-3.979-2.373c0.007,0.05,0.007,0.096-0.003,0.146
+						c0,0-0.591,3.524-1.07,6.375l2.438,1.977C6.965,25.612,10.177,24.211,10.177,24.211"></path>				
+				</svg><span>Workbook</span>
+				</div>
+
+				<div class="secondMore">
+
+				</div>
+				<div class="secondButtonWrapper">
+					
+
+					<div class="secondButton " data-secondmodule="1">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+								<div class="secondSub">1</div>
+							</div>
+
+					</div>
+
+					<div class="secondButton " data-secondmodule="2">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">2</div>
+						</div>
+
+					</div>
+
+					<div class="secondButton " data-secondmodule="3">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">3</div>
+						</div>
+
+					</div>
+					
+					<div class="secondButton " data-secondmodule="16">
+						<div class="secondModuleButton">
+							<div class="secondTitle" style="font-size:20px;padding-top:28px;">Revision</div>
+							<div class="secondSub" style="font-family:CFAsty Medium Oblique;font-size:14px;padding-top:11px;line-height:15px;">Units<br/>1-3</div>
+						</div>
+		
+					</div>
+					
+
+					<div class="secondButton " data-secondmodule="4">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">4</div>
+						</div>
+					</div>
+					
+
+
+					<div class="secondButton " data-secondmodule="5">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">5</div>
+						</div>
+					</div>
+					<div class="secondButton " data-secondmodule="6">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">6</div>
+						</div>
+
+					</div>
+					
+					<div class="secondButton " data-secondmodule="17">
+						<div class="secondModuleButton">
+							<div class="secondTitle" style="font-size:20px;padding-top:28px;">Revision</div>
+							<div class="secondSub" style="font-family:CFAsty Medium Oblique;font-size:14px;padding-top:11px;line-height:15px;">Units<br/>4-6</div>
+						</div>
+		
+					</div>
+					
+										
+					<div style="clear:both;"></div>
+					
+					<div class="secondButton " data-secondmodule="7">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">7</div>
+						</div>
+
+					</div>
+
+					<div class="secondButton " data-secondmodule="8">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">8</div>
+						</div>
+					</div>
+
+					<div class="secondButton " data-secondmodule="9">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+								<div class="secondSub">9</div>
+							</div>
+
+					</div>
+					
+					
+					<div class="secondButton " data-secondmodule="18">
+						<div class="secondModuleButton">
+							<div class="secondTitle" style="font-size:20px;padding-top:28px;">Revision</div>
+							<div class="secondSub" style="font-family:CFAsty Medium Oblique;font-size:14px;padding-top:11px;line-height:15px;">Units<br/>7-9</div>
+						</div>
+		
+					</div>
+
+					<div class="secondButton " data-secondmodule="10">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">10</div>
+						</div>
+
+
+					</div>
+
+					<div class="secondButton " data-secondmodule="11">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">11</div>
+						</div>
+
+					</div>
+					<div class="secondButton " data-secondmodule="12" >
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">12</div>
+						</div>
+					</div>
+					
+
+					<div class="secondButton " data-secondmodule="19">
+						<div class="secondModuleButton">
+							<div class="secondTitle" style="font-size:20px;padding-top:28px;">Revision</div>
+							<div class="secondSub" style="font-family:CFAsty Medium Oblique;font-size:14px;padding-top:11px;line-height:15px;">Units<br/>10-12</div>
+						</div>
+		
+					</div>
+					
+
+					<div style="clear:both;"></div>
+					
+					
+					<div class="secondButton " data-secondmodule="13" style="margin-left:260px;" >
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">13</div>
+						</div>
+
+					</div>
+					
+					<div class="secondButton " data-secondmodule="14">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">14</div>
+						</div>
+					</div>
+
+					<div class="secondButton " data-secondmodule="15">
+						<div class="secondModuleButton">
+							<div class="secondTitle">Unit</div>
+							<div class="secondSub">15</div>
+						</div>
+					</div>
+
+		
+					<div class="secondButton " data-secondmodule="20">
+						<div class="secondModuleButton">
+							<div class="secondTitle" style="font-size:20px;padding-top:28px;">Revision</div>
+							<div class="secondSub" style="font-family:CFAsty Medium Oblique;font-size:14px;padding-top:11px;line-height:15px;">Units<br/>13-15</div>
+						</div>
+
+					</div>
+					
+				</div>
+			</div>
+
+			
+
+			
+
+			<div data-second="VW" style="margin-bottom:100px;">
+				<div class="secondLevelHeader" style="width:760px;line-height:80px;padding-top:14px;height:128px;">
+					<svg width="55px" height="55px" viewBox="0 0 45 45" enable-background="new 0 0 45 45" style="bottom:0px;">
+					<path fill="#00A5FF" d="M37.28,22.202l-3.468,2.718v-1.603c0-1.099-0.895-1.987-1.994-1.987h-9.326
+					c-1.101,0-1.992,0.889-1.992,1.987v6.446c0,1.097,0.892,1.989,1.992,1.989h9.326c1.1,0,1.994-0.893,1.994-1.989V28.16
+					l3.468,2.718c0.541,0.424,1.22-0.106,1.22-0.953v-6.768C38.5,22.31,37.821,21.779,37.28,22.202z"/>
+					<path fill="#00A5FF" d="M30.126,20.406c1.564,0,2.83-1.266,2.83-2.828c0-1.562-1.266-2.825-2.83-2.825
+					c-1.566,0-2.832,1.264-2.832,2.825C27.294,19.141,28.56,20.406,30.126,20.406z"/>
+
+					<path fill="#00A5FF" d="M25.024,15.037l-3.356,4.376c0.52,0.604,1.28,0.993,2.139,0.993c1.564,0,2.832-1.266,2.832-2.828
+					C26.639,16.454,25.977,15.492,25.024,15.037z"/>
+
+					<path fill="#00A5FF" d="M14.842,12.188c0,0,1.452-0.044,3.53,1.634c2.079,1.68,2.433,3.184,2.433,3.184l-7.239,9.357
+					c0,0-0.137,0.027-0.209,0.054l-7.064,3.084l1.305-7.736c0.012-0.076,0.004-0.217,0.004-0.217L14.842,12.188z M21.496,15.907
+					c0,0-0.783-1.871-2.277-3.078c-1.495-1.209-3.558-1.64-3.558-1.64c1.27-1.64,3.603-1.912,5.213-0.608
+					C22.487,11.883,22.765,14.27,21.496,15.907 M13.076,25.757c0.026-0.013,0.056-0.014,0.08-0.018
+					c-0.418-0.592-1.163-1.521-2.211-2.367c-1.028-0.83-2.018-1.318-2.651-1.579c0.004,0.033,0.004,0.064-0.004,0.098
+					c0,0-0.394,2.345-0.714,4.24l1.626,1.316C10.936,26.689,13.076,25.757,13.076,25.757"/>
+				</svg><span>Videos & Worksheets</span><!-- <br><span style="font-size:33px;font-style:italic;">Video Master level B2</span> -->
+				</div>
+				
+				
+				<div class="secondButtonWrapper">				
+					<div class="secondButton"  >
+						<div class="secondModuleButton">
+							<div class="secondTitle" style="font-size:20px;line-height:9px;padding-top: 20px;">
+								<span style="display:block;">Video 1</span><br>
+								<span style="color:#4b4486;font-style:italic;font-weight:normal;line-height: 19px;">Revision:<br>Units 1-3</span>
+							</div>
+								<div class="secondSub" style="margin-top: 3px;font-size:22px">								
+									<svg width="45px" height="45px" viewBox="0 0 45 45" data-video="Video_1" data-targetsub="1">
+									<circle opacity="0.8" fill="#FFFFFF" cx="22.5" cy="22.5" r="22.5"/>
+									<circle opacity="0" fill="#FFFFFF" cx="22.5" cy="22.5" r="22.5"/>
+
+										<g fill="#00A5FF">
+											<path  d="M33.686,20.509l-4.545,3.562V21.97c0-1.44-1.173-2.604-2.613-2.604H14.304
+												c-1.443,0-2.612,1.164-2.612,2.604v8.449c0,1.438,1.169,2.608,2.612,2.608h12.224c1.44,0,2.613-1.171,2.613-2.608v-2.102
+												l4.545,3.563c0.71,0.555,1.6-0.139,1.6-1.249V21.76C35.285,20.649,34.396,19.954,33.686,20.509z"/>
+											<ellipse  cx="16.026" cy="14.449" rx="3.711" ry="3.705"/>
+											<path  d="M24.31,18.154c2.05,0,3.708-1.659,3.708-3.707c0-2.046-1.658-3.703-3.708-3.703
+												c-2.055,0-3.713,1.657-3.713,3.703C20.597,16.495,22.255,18.154,24.31,18.154z"/>
+										</g>
+									</svg>									
+									<svg width="45px" height="45px" viewBox="0 0 45 45" data-secondmodule="1" data-gotoframe="1">
+										<circle opacity="0.8" fill="#FFFFFF" cx="22.5" cy="22.5" r="22.5"/>
+										<circle opacity="0" fill="#FFFFFF" cx="22.5" cy="22.5" r="22.5"/>
+										<g fill="#00A5FF">		
+											<path  d="M37.28,22.202l-3.468,2.718v-1.603c0-1.099-0.895-1.987-1.994-1.987h-9.326
+												c-1.101,0-1.992,0.889-1.992,1.987v6.446c0,1.097,0.892,1.989,1.992,1.989h9.326c1.1,0,1.994-0.893,1.994-1.989V28.16
+												l3.468,2.718c0.541,0.424,1.22-0.106,1.22-0.953v-6.768C38.5,22.31,37.821,21.779,37.28,22.202z"/>
+											<path  d="M30.126,20.406c1.564,0,2.83-1.266,2.83-2.828c0-1.562-1.266-2.825-2.83-2.825
+												c-1.566,0-2.832,1.264-2.832,2.825C27.294,19.141,28.56,20.406,30.126,20.406z"/>			
+											<path  d="M25.024,15.037l-3.356,4.376c0.52,0.604,1.28,0.993,2.139,0.993c1.564,0,2.832-1.266,2.832-2.828
+												C26.639,16.454,25.977,15.492,25.024,15.037z"/>		
+											<path  d="M14.842,12.188c0,0,1.452-0.044,3.53,1.634c2.079,1.68,2.433,3.184,2.433,3.184l-7.239,9.357
+												c0,0-0.137,0.027-0.209,0.054l-7.064,3.084l1.305-7.736c0.012-0.076,0.004-0.217,0.004-0.217L14.842,12.188z M21.496,15.907
+												c0,0-0.783-1.871-2.277-3.078c-1.495-1.209-3.558-1.64-3.558-1.64c1.27-1.64,3.603-1.912,5.213-0.608
+												C22.487,11.883,22.765,14.27,21.496,15.907 M13.076,25.757c0.026-0.013,0.056-0.014,0.08-0.018
+												c-0.418-0.592-1.163-1.521-2.211-2.367c-1.028-0.83-2.018-1.318-2.651-1.579c0.004,0.033,0.004,0.064-0.004,0.098
+												c0,0-0.394,2.345-0.714,4.24l1.626,1.316C10.936,26.689,13.076,25.757,13.076,25.757"/>
+											</g>
+									</svg>								
+								</div>
+							</div>					
+					</div>
+					
+					<div class="secondButton "  >
+						<div class="secondModuleButton">
+							<div class="secondTitle" style="font-size:20px;line-height:9px;padding-top: 20px;">
+								<span style="display:block;">Video 2</span><br>
+								<span style="color:#4b4486;font-style:italic;font-weight:normal;line-height: 19px;">Revision:<br>Units 4-6</span>
+							</div>
+								<div class="secondSub" style="margin-top: 3px;font-size:22px">								
+									<svg width="45px" height="45px" viewBox="0 0 45 45" data-video="Video_2" data-targetsub="2">
+									<circle opacity="0.8" fill="#FFFFFF" cx="22.5" cy="22.5" r="22.5"/>
+									<circle opacity="0" fill="#FFFFFF" cx="22.5" cy="22.5" r="22.5"/>
+
+										<g fill="#00A5FF">
+											<path  d="M33.686,20.509l-4.545,3.562V21.97c0-1.44-1.173-2.604-2.613-2.604H14.304
+												c-1.443,0-2.612,1.164-2.612,2.604v8.449c0,1.438,1.169,2.608,2.612,2.608h12.224c1.44,0,2.613-1.171,2.613-2.608v-2.102
+												l4.545,3.563c0.71,0.555,1.6-0.139,1.6-1.249V21.76C35.285,20.649,34.396,19.954,33.686,20.509z"/>
+											<ellipse  cx="16.026" cy="14.449" rx="3.711" ry="3.705"/>
+											<path  d="M24.31,18.154c2.05,0,3.708-1.659,3.708-3.707c0-2.046-1.658-3.703-3.708-3.703
+												c-2.055,0-3.713,1.657-3.713,3.703C20.597,16.495,22.255,18.154,24.31,18.154z"/>
+										</g>
+									</svg>									
+									<svg width="45px" height="45px" viewBox="0 0 45 45" data-secondmodule="2" data-gotoframe="1">
+										<circle opacity="0.8" fill="#FFFFFF" cx="22.5" cy="22.5" r="22.5"/>
+										<circle opacity="0" fill="#FFFFFF" cx="22.5" cy="22.5" r="22.5"/>
+										<g fill="#00A5FF">		
+											<path  d="M37.28,22.202l-3.468,2.718v-1.603c0-1.099-0.895-1.987-1.994-1.987h-9.326
+												c-1.101,0-1.992,0.889-1.992,1.987v6.446c0,1.097,0.892,1.989,1.992,1.989h9.326c1.1,0,1.994-0.893,1.994-1.989V28.16
+												l3.468,2.718c0.541,0.424,1.22-0.106,1.22-0.953v-6.768C38.5,22.31,37.821,21.779,37.28,22.202z"/>
+											<path  d="M30.126,20.406c1.564,0,2.83-1.266,2.83-2.828c0-1.562-1.266-2.825-2.83-2.825
+												c-1.566,0-2.832,1.264-2.832,2.825C27.294,19.141,28.56,20.406,30.126,20.406z"/>			
+											<path  d="M25.024,15.037l-3.356,4.376c0.52,0.604,1.28,0.993,2.139,0.993c1.564,0,2.832-1.266,2.832-2.828
+												C26.639,16.454,25.977,15.492,25.024,15.037z"/>		
+											<path  d="M14.842,12.188c0,0,1.452-0.044,3.53,1.634c2.079,1.68,2.433,3.184,2.433,3.184l-7.239,9.357
+												c0,0-0.137,0.027-0.209,0.054l-7.064,3.084l1.305-7.736c0.012-0.076,0.004-0.217,0.004-0.217L14.842,12.188z M21.496,15.907
+												c0,0-0.783-1.871-2.277-3.078c-1.495-1.209-3.558-1.64-3.558-1.64c1.27-1.64,3.603-1.912,5.213-0.608
+												C22.487,11.883,22.765,14.27,21.496,15.907 M13.076,25.757c0.026-0.013,0.056-0.014,0.08-0.018
+												c-0.418-0.592-1.163-1.521-2.211-2.367c-1.028-0.83-2.018-1.318-2.651-1.579c0.004,0.033,0.004,0.064-0.004,0.098
+												c0,0-0.394,2.345-0.714,4.24l1.626,1.316C10.936,26.689,13.076,25.757,13.076,25.757"/>
+											</g>
+									</svg>								
+								</div>
+							</div>					
+					</div>
+					
+					<div class="secondButton "  >
+						<div class="secondModuleButton">
+							<div class="secondTitle" style="font-size:20px;line-height:9px;padding-top: 20px;">
+								<span style="display:block;">Video 3</span><br>
+								<span style="color:#4b4486;font-style:italic;font-weight:normal;line-height: 19px;">Revision:<br>Units 7-9</span>
+							</div>
+								<div class="secondSub" style="margin-top: 3px;font-size:22px">								
+									<svg width="45px" height="45px" viewBox="0 0 45 45" data-video="Video_3" data-targetsub="3">
+									<circle opacity="0.8" fill="#FFFFFF" cx="22.5" cy="22.5" r="22.5"/>
+										<g fill="#00A5FF">
+											<path  d="M33.686,20.509l-4.545,3.562V21.97c0-1.44-1.173-2.604-2.613-2.604H14.304
+												c-1.443,0-2.612,1.164-2.612,2.604v8.449c0,1.438,1.169,2.608,2.612,2.608h12.224c1.44,0,2.613-1.171,2.613-2.608v-2.102
+												l4.545,3.563c0.71,0.555,1.6-0.139,1.6-1.249V21.76C35.285,20.649,34.396,19.954,33.686,20.509z"/>
+											<ellipse  cx="16.026" cy="14.449" rx="3.711" ry="3.705"/>
+											<path  d="M24.31,18.154c2.05,0,3.708-1.659,3.708-3.707c0-2.046-1.658-3.703-3.708-3.703
+												c-2.055,0-3.713,1.657-3.713,3.703C20.597,16.495,22.255,18.154,24.31,18.154z"/>
+										</g>
+									</svg>									
+									<svg width="45px" height="45px" viewBox="0 0 45 45" data-secondmodule="3" data-gotoframe="1">
+										<circle opacity="0.8" fill="#FFFFFF" cx="22.5" cy="22.5" r="22.5"/>
+										<g fill="#00A5FF">		
+											<path  d="M37.28,22.202l-3.468,2.718v-1.603c0-1.099-0.895-1.987-1.994-1.987h-9.326
+												c-1.101,0-1.992,0.889-1.992,1.987v6.446c0,1.097,0.892,1.989,1.992,1.989h9.326c1.1,0,1.994-0.893,1.994-1.989V28.16
+												l3.468,2.718c0.541,0.424,1.22-0.106,1.22-0.953v-6.768C38.5,22.31,37.821,21.779,37.28,22.202z"/>
+											<path  d="M30.126,20.406c1.564,0,2.83-1.266,2.83-2.828c0-1.562-1.266-2.825-2.83-2.825
+												c-1.566,0-2.832,1.264-2.832,2.825C27.294,19.141,28.56,20.406,30.126,20.406z"/>			
+											<path  d="M25.024,15.037l-3.356,4.376c0.52,0.604,1.28,0.993,2.139,0.993c1.564,0,2.832-1.266,2.832-2.828
+												C26.639,16.454,25.977,15.492,25.024,15.037z"/>		
+											<path  d="M14.842,12.188c0,0,1.452-0.044,3.53,1.634c2.079,1.68,2.433,3.184,2.433,3.184l-7.239,9.357
+												c0,0-0.137,0.027-0.209,0.054l-7.064,3.084l1.305-7.736c0.012-0.076,0.004-0.217,0.004-0.217L14.842,12.188z M21.496,15.907
+												c0,0-0.783-1.871-2.277-3.078c-1.495-1.209-3.558-1.64-3.558-1.64c1.27-1.64,3.603-1.912,5.213-0.608
+												C22.487,11.883,22.765,14.27,21.496,15.907 M13.076,25.757c0.026-0.013,0.056-0.014,0.08-0.018
+												c-0.418-0.592-1.163-1.521-2.211-2.367c-1.028-0.83-2.018-1.318-2.651-1.579c0.004,0.033,0.004,0.064-0.004,0.098
+												c0,0-0.394,2.345-0.714,4.24l1.626,1.316C10.936,26.689,13.076,25.757,13.076,25.757"/>
+											</g>
+									</svg>								
+								</div>
+							</div>					
+					</div>
+					
+					<div class="secondButton "  >
+						<div class="secondModuleButton">
+							<div class="secondTitle" style="font-size:20px;line-height:9px;padding-top: 20px;">
+								<span style="display:block;">Video 4</span><br>
+								<span style="color:#4b4486;font-style:italic;font-weight:normal;line-height: 19px;">Revision:<br>Units 10-12</span>
+							</div>
+								<div class="secondSub" style="margin-top: 3px;font-size:22px">								
+									<svg width="45px" height="45px" viewBox="0 0 45 45" data-video="Video_4" data-targetsub="4">
+									<circle opacity="0.8" fill="#FFFFFF" cx="22.5" cy="22.5" r="22.5"/>
+										<g fill="#00A5FF">
+											<path  d="M33.686,20.509l-4.545,3.562V21.97c0-1.44-1.173-2.604-2.613-2.604H14.304
+												c-1.443,0-2.612,1.164-2.612,2.604v8.449c0,1.438,1.169,2.608,2.612,2.608h12.224c1.44,0,2.613-1.171,2.613-2.608v-2.102
+												l4.545,3.563c0.71,0.555,1.6-0.139,1.6-1.249V21.76C35.285,20.649,34.396,19.954,33.686,20.509z"/>
+											<ellipse  cx="16.026" cy="14.449" rx="3.711" ry="3.705"/>
+											<path  d="M24.31,18.154c2.05,0,3.708-1.659,3.708-3.707c0-2.046-1.658-3.703-3.708-3.703
+												c-2.055,0-3.713,1.657-3.713,3.703C20.597,16.495,22.255,18.154,24.31,18.154z"/>
+										</g>
+									</svg>									
+									<svg width="45px" height="45px" viewBox="0 0 45 45" data-secondmodule="4" data-gotoframe="1">
+										<circle opacity="0.8" fill="#FFFFFF" cx="22.5" cy="22.5" r="22.5"/>
+										<g fill="#00A5FF">		
+											<path  d="M37.28,22.202l-3.468,2.718v-1.603c0-1.099-0.895-1.987-1.994-1.987h-9.326
+												c-1.101,0-1.992,0.889-1.992,1.987v6.446c0,1.097,0.892,1.989,1.992,1.989h9.326c1.1,0,1.994-0.893,1.994-1.989V28.16
+												l3.468,2.718c0.541,0.424,1.22-0.106,1.22-0.953v-6.768C38.5,22.31,37.821,21.779,37.28,22.202z"/>
+											<path  d="M30.126,20.406c1.564,0,2.83-1.266,2.83-2.828c0-1.562-1.266-2.825-2.83-2.825
+												c-1.566,0-2.832,1.264-2.832,2.825C27.294,19.141,28.56,20.406,30.126,20.406z"/>			
+											<path  d="M25.024,15.037l-3.356,4.376c0.52,0.604,1.28,0.993,2.139,0.993c1.564,0,2.832-1.266,2.832-2.828
+												C26.639,16.454,25.977,15.492,25.024,15.037z"/>		
+											<path  d="M14.842,12.188c0,0,1.452-0.044,3.53,1.634c2.079,1.68,2.433,3.184,2.433,3.184l-7.239,9.357
+												c0,0-0.137,0.027-0.209,0.054l-7.064,3.084l1.305-7.736c0.012-0.076,0.004-0.217,0.004-0.217L14.842,12.188z M21.496,15.907
+												c0,0-0.783-1.871-2.277-3.078c-1.495-1.209-3.558-1.64-3.558-1.64c1.27-1.64,3.603-1.912,5.213-0.608
+												C22.487,11.883,22.765,14.27,21.496,15.907 M13.076,25.757c0.026-0.013,0.056-0.014,0.08-0.018
+												c-0.418-0.592-1.163-1.521-2.211-2.367c-1.028-0.83-2.018-1.318-2.651-1.579c0.004,0.033,0.004,0.064-0.004,0.098
+												c0,0-0.394,2.345-0.714,4.24l1.626,1.316C10.936,26.689,13.076,25.757,13.076,25.757"/>
+											</g>
+									</svg>								
+								</div>
+							</div>					
+					</div>
+					
+					
+					<div class="secondButton "  >
+						<div class="secondModuleButton">
+							<div class="secondTitle" style="font-size:20px;line-height:9px;padding-top: 20px;">
+								<span style="display:block;">Video 5</span><br>
+								<span style="color:#4b4486;font-style:italic;font-weight:normal;line-height: 19px;">Revision:<br>Units 13-15</span>
+							</div>
+								<div class="secondSub" style="margin-top: 3px;font-size:22px">								
+									<svg width="45px" height="45px" viewBox="0 0 45 45" data-video="Video_5" data-targetsub="5">
+									<circle opacity="0.8" fill="#FFFFFF" cx="22.5" cy="22.5" r="22.5"/>
+									<circle opacity="0" fill="#FFFFFF" cx="22.5" cy="22.5" r="22.5"/>
+
+										<g fill="#00A5FF">
+											<path  d="M33.686,20.509l-4.545,3.562V21.97c0-1.44-1.173-2.604-2.613-2.604H14.304
+												c-1.443,0-2.612,1.164-2.612,2.604v8.449c0,1.438,1.169,2.608,2.612,2.608h12.224c1.44,0,2.613-1.171,2.613-2.608v-2.102
+												l4.545,3.563c0.71,0.555,1.6-0.139,1.6-1.249V21.76C35.285,20.649,34.396,19.954,33.686,20.509z"/>
+											<ellipse  cx="16.026" cy="14.449" rx="3.711" ry="3.705"/>
+											<path  d="M24.31,18.154c2.05,0,3.708-1.659,3.708-3.707c0-2.046-1.658-3.703-3.708-3.703
+												c-2.055,0-3.713,1.657-3.713,3.703C20.597,16.495,22.255,18.154,24.31,18.154z"/>
+										</g>
+									</svg>									
+									<svg width="45px" height="45px" viewBox="0 0 45 45" data-secondmodule="5" data-gotoframe="1">
+										<circle opacity="0.8" fill="#FFFFFF" cx="22.5" cy="22.5" r="22.5"/>
+										<circle opacity="0" fill="#FFFFFF" cx="22.5" cy="22.5" r="22.5"/>
+										<g fill="#00A5FF">		
+											<path  d="M37.28,22.202l-3.468,2.718v-1.603c0-1.099-0.895-1.987-1.994-1.987h-9.326
+												c-1.101,0-1.992,0.889-1.992,1.987v6.446c0,1.097,0.892,1.989,1.992,1.989h9.326c1.1,0,1.994-0.893,1.994-1.989V28.16
+												l3.468,2.718c0.541,0.424,1.22-0.106,1.22-0.953v-6.768C38.5,22.31,37.821,21.779,37.28,22.202z"/>
+											<path  d="M30.126,20.406c1.564,0,2.83-1.266,2.83-2.828c0-1.562-1.266-2.825-2.83-2.825
+												c-1.566,0-2.832,1.264-2.832,2.825C27.294,19.141,28.56,20.406,30.126,20.406z"/>			
+											<path  d="M25.024,15.037l-3.356,4.376c0.52,0.604,1.28,0.993,2.139,0.993c1.564,0,2.832-1.266,2.832-2.828
+												C26.639,16.454,25.977,15.492,25.024,15.037z"/>		
+											<path  d="M14.842,12.188c0,0,1.452-0.044,3.53,1.634c2.079,1.68,2.433,3.184,2.433,3.184l-7.239,9.357
+												c0,0-0.137,0.027-0.209,0.054l-7.064,3.084l1.305-7.736c0.012-0.076,0.004-0.217,0.004-0.217L14.842,12.188z M21.496,15.907
+												c0,0-0.783-1.871-2.277-3.078c-1.495-1.209-3.558-1.64-3.558-1.64c1.27-1.64,3.603-1.912,5.213-0.608
+												C22.487,11.883,22.765,14.27,21.496,15.907 M13.076,25.757c0.026-0.013,0.056-0.014,0.08-0.018
+												c-0.418-0.592-1.163-1.521-2.211-2.367c-1.028-0.83-2.018-1.318-2.651-1.579c0.004,0.033,0.004,0.064-0.004,0.098
+												c0,0-0.394,2.345-0.714,4.24l1.626,1.316C10.936,26.689,13.076,25.757,13.076,25.757"/>
+											</g>
+									</svg>								
+								</div>
+							</div>					
+					</div>
+					
+					
+					
+					
+					
+					
+						
+				</div>			
+			</div>
+			<div class="secondBack">
+				<svg width="40px" height="40px" viewBox="0 0 40 40" class="secondBackbtn ">
+
+					<circle fill="white" cx="20" cy="20" r="19.5"></circle>
+					<path fill="gray" d="M13.372,16.936L23.407,6.901c0.526-0.526,1.378-0.526,1.904,0c0.523,0.526,0.523,1.377,0,1.904L15.056,19.062
+						l10.256,10.257c0.263,0.264,0.395,0.606,0.395,0.952c0,0.344-0.132,0.688-0.395,0.952c-0.525,0.525-1.377,0.525-1.903,0
+						L13.374,21.188l-2.08-2.126L13.372,16.936z"></path>
+
+				</svg>
+
+			</div>
+
+
+
+
+
+		</div>
+
+
+
+
+
+
+
+	</div>
+
+	<div class="videoWrapper">
+		<div class="videoContainer">
+			<video>
+			  <source type="video/mp4">
+			</video>
+
+
+		</div>
+		<div class="subs"><div class="subsSpan"></div></div>
+		<div class="extraInfoVideo">
+			<div class="extraInfoCenterVideo">
+				<div class="playBtnWrapper videoPlayBtn videoPause">
+						<svg width="40px" height="40px" viewBox="0 0 25 25">
+							<circle fill="transparent" cx="12.5" cy="12.5" r="12"  stroke="#FFFFFF" stroke-width="1" />
+							<g class="gPlay">
+
+							<path fill="white" d="M8.868,7.648c0-0.641,0.434-0.87,0.963-0.509l8.608,5.071c0.529,0.36,0.529,0.95,0,1.312l-8.608,5.07
+								c-0.529,0.36-0.962,0.132-0.962-0.508L8.868,7.648z"/>
+							</g>
+							<g class="gPause">
+								<path fill="white" d="M11.511,17.028c0,0.344-0.28,0.623-0.623,0.623H8.884c-0.343,0-0.623-0.279-0.623-0.623V7.944
+								c0-0.343,0.28-0.623,0.623-0.623h2.004c0.342,0,0.623,0.28,0.623,0.623V17.028z"/>
+								<path fill="white" d="M16.487,17.028c0,0.344-0.28,0.623-0.623,0.623H13.86c-0.343,0-0.623-0.279-0.623-0.623V7.944
+								c0-0.343,0.28-0.623,0.623-0.623h2.004c0.343,0,0.623,0.28,0.623,0.623V17.028z"/>
+							</g>
+						</svg>
+					</div>
+					<div class="videoBarWrapper">
+						<div class="videoTimer">00:00</div>
+						<div class="videoBar">
+							<div class="videobarRed"></div>
+						</div>
+					</div>
+					<div class="playBtnWrapper videostopBtn">
+						<svg width="40px" height="40px" viewBox="0 0 25 25" >
+							<circle fill="transparent" cx="12.5" cy="12.5" r="12"  stroke="#FFFFFF" stroke-width="1"/>
+
+							<path fill="white" d="M17.375,16.785c0,0.324-0.266,0.592-0.592,0.592H8.217c-0.326,0-0.592-0.268-0.592-0.592V8.217
+								c0-0.326,0.266-0.592,0.592-0.592h8.566c0.326,0,0.592,0.266,0.592,0.592V16.785z"/>
+						</svg>
+					</div>
+					<div class="subsOn">
+						<svg width="40px" height="40px" viewBox="0 0 32 32" >
+							<circle fill="transparent" stroke="#FFFFFF" cx="16" cy="16" r="15.5"/>
+							<g fill="#FFFFFF">
+								<path d="M23.141,24.823h-0.205c-0.517,0-0.93-0.105-1.033-0.413l-1.522-4.234h-7.588l-1.473,4.234
+								c-0.103,0.308-0.513,0.413-1.032,0.413h-0.129c-0.773,0-1.11-0.156-1.11-0.44c0-0.101,0.026-0.205,0.078-0.359l6.119-16.96
+								c0.103-0.309,0.517-0.412,1.031-0.412h0.75c0.518,0,0.928,0.104,1.033,0.412l6.117,16.985c0.053,0.13,0.076,0.234,0.076,0.335
+								C24.252,24.643,23.914,24.823,23.141,24.823z M19.684,18.216l-2.709-7.694l-0.338-1.498l-0.414,1.498l-2.711,7.694H19.684z"/>
+								<polygon  points="1.864,23.152 29.21,6.557 30.56,8.715 3.214,25.311 	"/>
+							</g>
+						</svg>
+
+
+
+
+					</div>
+					<div class="clVideo">
+						<svg width="40px" height="40px" viewBox="0 -5 35 35" class="closeVideo">
+							<circle fill="transparent" stroke="#FFFFFF" cx="17.5" cy="12.5" r="17" />
+							<path fill="white" d="M18.915,12.499l6.686-6.685c0.352-0.351,0.352-0.918,0-1.269c-0.176-0.175-0.404-0.263-0.633-0.263
+								c-0.23,0-0.459,0.088-0.635,0.263l-6.834,6.833l-6.832-6.833c-0.352-0.349-0.918-0.349-1.27,0c-0.35,0.351-0.35,0.919,0,1.269
+								l6.686,6.687l-6.686,6.685c-0.35,0.351-0.35,0.918,0,1.269c0.176,0.175,0.406,0.263,0.635,0.263c0.23,0,0.457-0.088,0.635-0.263
+								l6.832-6.833l6.834,6.833c0.35,0.349,0.918,0.349,1.268,0c0.352-0.351,0.352-0.919,0-1.269L18.915,12.499z"/>
+
+						</svg>
+
+					</div>
+				</div>
+			</div>
+
+	</div>
+
+	<div class="mainOptions">
+
+
+
+
+
+
+
+
+
+
+				<div class="modulesMore">
+					<span class="modulesTrigger">
+					<svg x="0px" y="0px" width="23px" height="13px" style="margin:0px 14px 0px 12px;" viewbox="0 0 23 13">
+						<path fill="#505050" d="M13.392,1.938l8.928,8.929c0.468,0.468,0.468,1.226,0,1.694c-0.468,0.466-1.226,0.466-1.694,0L11.5,3.436
+						l-9.125,9.125c-0.235,0.233-0.54,0.351-0.848,0.351c-0.306,0-0.611-0.117-0.847-0.351c-0.468-0.468-0.468-1.226,0-1.693
+						l8.928-8.928L11.5,0.089L13.392,1.938z"/>
+					</svg>
+					<span>Units <span style="font-family:'Arial'">& </span>more</span>
+					</span>
+					<div class="modulesExtra">
+						<!-- <div class="scrollMore">
+							<div class="scrollHandleMore"></div>
+						</div> -->
+						<!-- <div data-extramodule="Hello">
+							<span>Hello</span>
+							<div class="modulesExtraSub">
+								<span data-extra="SB">Student's Book</span>
+								
+								<span data-type="VC">Vocabulary List</span>
+								
+							</div>
+						</div> -->
+						
+						<div data-extramodule="1">
+							<span>Unit 1</span>
+							<div class="modulesExtraSub">
+								<span data-extra="SB">Student's Book</span>
+								<span data-extra="WB">Workbook</span>
+								<span data-type="VC">Vocabulary List</span>
+								
+
+							</div>
+						</div>
+						<div data-extramodule="2">
+							<span>Unit 2</span>
+							<div class="modulesExtraSub">
+								<span data-extra="SB">Student's Book</span>
+								<span data-extra="WB">Workbook</span>
+								<span data-type="VC">Vocabulary List</span>
+								
+
+							</div>
+						</div>
+						<div data-extramodule="3">
+							<span>Unit 3</span>
+							<div class="modulesExtraSub">
+								<span data-extra="SB">Student's Book</span>
+								<span data-extra="WB">Workbook</span>
+								<span data-type="VC">Vocabulary List</span>
+								
+							</div>
+						</div>
+						<div data-extramodule="16">
+							<span>Revision 1-3</span>
+							<div class="modulesExtraSub">
+								<span data-extra="SB">Student's Book</span>
+								<span data-extra="WB">Workbook</span>
+								<span data-type="VC">Vocabulary List</span>
+								<span data-secondtarget="VW">Video & Worksheet</span>
+							</div>
+						</div>
+						
+						<div data-extramodule="4">
+							<span>Unit 4</span>
+							<div class="modulesExtraSub">
+								<span data-extra="SB">Student's Book</span>
+								<span data-extra="WB">Workbook</span>
+								<span data-type="VC">Vocabulary List</span>
+								
+							</div>
+						</div>
+							
+						<div data-extramodule="5">
+							<span>Unit 5</span>
+							<div class="modulesExtraSub">
+								<span data-extra="SB">Student's Book</span>
+								<span data-extra="WB">Workbook</span>
+								<span data-type="VC">Vocabulary List</span>
+								
+							</div>
+						</div>
+
+						<div data-extramodule="6">
+							<span>Unit 6</span>
+							<div class="modulesExtraSub">
+								<span data-extra="SB">Student's Book</span>
+								<span data-extra="WB">Workbook</span>
+								<span data-type="VC">Vocabulary List</span>
+								
+							</div>
+						</div>
+						<div data-extramodule="17">
+							<span>Revision 4-6</span>
+							<div class="modulesExtraSub">
+								<span data-extra="SB">Student's Book</span>
+								<span data-extra="WB">Workbook</span>
+								<span data-type="VC">Vocabulary List</span>
+								<span data-secondtarget="VW">Video & Worksheet</span>
+							</div>
+						</div>
+
+						<div data-extramodule="7">
+							<span>Unit 7</span>
+							<div class="modulesExtraSub">
+								<span data-extra="SB">Student's Book</span>
+								<span data-extra="WB">Workbook</span>
+								<span data-type="VC">Vocabulary List</span>
+								
+							</div>
+						</div>
+						<div data-extramodule="8">
+							<span>Unit 8</span>
+							<div class="modulesExtraSub">
+								<span data-extra="SB">Student's Book</span>
+								<span data-extra="WB">Workbook</span>
+								<span data-type="VC">Vocabulary List</span>
+								
+							</div>
+						</div>
+				
+							
+						<div data-extramodule="9">
+							<span>Unit 9</span>
+							<div class="modulesExtraSub">
+								<span data-extra="SB">Student's Book</span>
+								<span data-extra="WB">Workbook</span>
+								<span data-type="VC">Vocabulary List</span>
+								
+
+							</div>
+						</div>
+						<div data-extramodule="18">
+							<span>Revision 7-9</span>
+							<div class="modulesExtraSub">
+								<span data-extra="SB">Student's Book</span>
+								<span data-extra="WB">Workbook</span>
+								<span data-type="VC">Vocabulary List</span>
+								<span data-secondtarget="VW">Video & Worksheet</span>
+							</div>
+						</div>
+						<div data-extramodule="10">
+							<span>Unit 10</span>
+							<div class="modulesExtraSub">
+								<span data-extra="SB">Student's Book</span>
+								<span data-extra="WB">Workbook</span>
+								<span data-type="VC">Vocabulary List</span>
+								
+
+							</div>
+						</div>
+						<div data-extramodule="11">
+							<span>Unit 11</span>
+							<div class="modulesExtraSub">
+								<span data-extra="SB">Student's Book</span>
+								<span data-extra="WB">Workbook</span>
+								<span data-type="VC">Vocabulary List</span>
+								
+							</div>
+						</div>
+						<div data-extramodule="12">
+							<span>Unit 12</span>
+							<div class="modulesExtraSub">
+								<span data-extra="SB">Student's Book</span>
+								<span data-extra="WB">Workbook</span>
+								<span data-type="VC">Vocabulary List</span>
+								
+							</div>
+						</div>
+					
+							<div data-extramodule="19">
+							<span>Revision 10-12</span>
+							<div class="modulesExtraSub">
+								<span data-extra="SB">Student's Book</span>
+								<span data-extra="WB">Workbook</span>
+								<span data-type="VC">Vocabulary List</span>
+								<span data-secondtarget="VW">Video & Worksheet</span>
+							</div>
+						</div>
+						<div data-extramodule="13">
+							<span>Unit 13</span>
+							<div class="modulesExtraSub">
+								<span data-extra="SB">Student's Book</span>
+								<span data-extra="WB">Workbook</span>
+								<span data-type="VC">Vocabulary List</span>
+								
+							</div>
+						</div>
+
+						<div data-extramodule="14">
+							<span>Unit 14</span>
+							<div class="modulesExtraSub">
+								<span data-extra="SB">Student's Book</span>
+								<span data-extra="WB">Workbook</span>
+								<span data-type="VC">Vocabulary List</span>
+								
+							</div>
+						</div>
+
+						<div data-extramodule="15">
+							<span>Unit 15</span>
+							<div class="modulesExtraSub">
+								<span data-extra="SB">Student's Book</span>
+								<span data-extra="WB">Workbook</span>
+								<span data-type="VC">Vocabulary List</span>
+								
+							</div>
+						</div>
+
+						<!-- <div data-extramodule="16"> -->
+							<!-- <span>Unit 16</span> -->
+							<!-- <div class="modulesExtraSub"> -->
+								<!-- <span data-extra="SB">Student's Book</span> -->
+								<!-- <span data-extra="WB">Workbook</span> -->
+								<!-- <span data-type="VC">Vocabulary List</span> -->
+								
+							<!-- </div> -->
+						<!-- </div> -->
+							<div data-extramodule="20">
+							<span>Revision 13-15</span>
+							<div class="modulesExtraSub">
+								<span data-extra="SB">Student's Book</span>
+								<span data-extra="WB">Workbook</span>
+								<span data-type="VC">Vocabulary List</span>
+								<span data-secondtarget="VW">Video & Worksheet</span>
+							</div>
+						</div>
+
+
+
+					</div>
+				</div>
+
+
+
+
+
+
+
+
+				<a href="http://www.mmpublications.com/" target="_blank">
+				<svg width="100px" height="50px" viewBox="0 0 100 50" >
+					<g>
+						<path fill="#FF0000" d="M48.455,18.076c0.014-4.09,3.332-7.435,7.424-7.435c4.104,0,7.43,3.325,7.43,7.427v14.719
+							c-1.814-2.057-4.472-3.357-7.43-3.357c-2.955,0-5.609,1.301-7.424,3.354V18.076z M45.989,18.076v14.708
+							c-1.813-2.053-4.469-3.354-7.426-3.354c-2.958,0-5.612,1.301-7.426,3.357V18.068c0-4.102,3.324-7.427,7.426-7.427
+							C42.656,10.641,45.975,13.986,45.989,18.076 M48.682,37.404c0.818-3.215,3.73-5.592,7.197-5.592c3.47,0,6.378,2.359,7.194,5.572
+							c0.137,0.613,0.669,1.053,1.323,1.053c0.76,0,1.375-0.615,1.375-1.375V18.108c0-5.432-4.437-9.851-9.893-9.851
+							c-3.721,0-6.969,2.06-8.656,5.095c-1.688-3.035-4.937-5.095-8.659-5.095c-5.454,0-9.89,4.419-9.89,9.851v18.955
+							c0,0.76,0.6,1.375,1.359,1.375c0.643,0,1.181-0.439,1.333-1.033c0.817-3.215,3.729-5.592,7.197-5.592s6.382,2.377,7.2,5.592
+							c0.211,0.602,0.774,1.033,1.451,1.033C47.893,38.438,48.466,38.004,48.682,37.404"/>
+					</g>
+					<rect x="-0.135" y="0" fill="none" width="100" height="50"/>
+				</svg>
+			</a>
+
+
+
+
+
+				<div style="clear:both;"></div>
+			</div>
+			<div class="IWBVersion">v </div>
+
+
+
+
+
+
+
+
+
+		</div>
+</div>
+</body>
+</html>
